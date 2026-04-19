@@ -21,7 +21,7 @@ Ingénieur cybersécurité, spécialisé en gouvernance SSI, réponse à inciden
 
 - **3 000 agents** sensibilisés via campagnes de phishing → taux de clic réduit de **55%**
 - **Top 2% mondial** TryHackMe
-- Pilotage conformité **NIS2** (Entité Essentielle) au Conseil Départemental du Val-d'Oise
+- Pilotage conformité **NIS2** (Entité Essentielle)
 
 ---
 
